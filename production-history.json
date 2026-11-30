@@ -54,6 +54,15 @@
       "period_end": "2026-11-28",
       "label": "الأسبوع الخامس",
       "note": "أربع أفكار تعليمية، بمقارنة مشاهدات داخل الحساب. لا ادعاء فايرل أو إنتاج أو نشر."
+    },
+    {
+      "number": 6,
+      "id": "W006",
+      "prepared_on": "2026-11-30",
+      "period_start": "2026-11-29",
+      "period_end": "2026-12-05",
+      "label": "الأسبوع السادس",
+      "note": "تشغيل30نوفمبر ضمن أسبوع29نوفمبر؛ أربع نصائح. لا إعادة ترقيم خطة السوشال أو مواعيد نشر."
     }
   ],
   "ideas": [
@@ -189,6 +198,12 @@
           "type": "source_observed_again",
           "week": 4,
           "basis": "مراجعة أسبوعية للمصدر وحفظ الحالة السابقة؛ لا اختيار جديد أو تكليف مكرر. الخطة الحية قرئت حتى الصف70."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ],
       "script_version": 4,
@@ -249,6 +264,12 @@
           "type": "source_observed_again",
           "week": 4,
           "basis": "مراجعة أسبوعية للمصدر وحفظ الحالة السابقة؛ لا اختيار جديد أو تكليف مكرر. الخطة الحية قرئت حتى الصف70."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -456,6 +477,12 @@
           "type": "existing_production_verified",
           "week": 5,
           "basis": "راجعنا التسليم المعتمد الحالي والخطة الحية: إنتاجv7واعتماد21نوفمبر والجدولة مسجلان؛ ليس نشرًا أو نتيجة تجربة."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -503,6 +530,12 @@
           "type": "observed_again",
           "week": 5,
           "basis": "ظهر المصدر المحفوظ مجددًا؛ لا اختيار إنتاج مكرر."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -620,6 +653,12 @@
           "type": "observed_again",
           "week": 5,
           "basis": "ظهر المصدر المحفوظ مجددًا؛ لا اختيار إنتاج مكرر."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -713,6 +752,12 @@
           "type": "observed_again",
           "week": 5,
           "basis": "ظهر المصدر المحفوظ مجددًا؛ لا اختيار إنتاج مكرر."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -748,6 +793,12 @@
           "type": "observed_again",
           "week": 5,
           "basis": "ظهر المصدر المحفوظ مجددًا؛ لا اختيار إنتاج مكرر."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -756,12 +807,12 @@
       "idea_id": "BR-W004-05",
       "topic_key": "coupon-field-discoverability-feedback",
       "title": "خانة الكوبون تساعد عميلك، أو تطلّعه يدور كود؟",
-      "state": "proposed",
-      "label": "مقترح للمراجعة؛ لم يعتمد أوينتج أوينشر",
+      "state": "approved_scheduled",
+      "label": "فيديوv4معتمد ومجدول؛ لم ينشر بعد",
       "format": "Reel",
       "selected_week": 4,
       "first_seen_week": 4,
-      "produced_week": null,
+      "produced_week": 5,
       "published_week": null,
       "source_url": "https://www.instagram.com/reel/DfxFZtvsBJG/",
       "source_platform": "instagram",
@@ -783,6 +834,17 @@
           "type": "observed_again",
           "week": 5,
           "basis": "ظهر المصدر المحفوظ مجددًا؛ لا اختيار إنتاج مكرر."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "existing_delivery_and_live_plan_verified",
+          "basis": "التسليم الحالي يثبت اعتمادv4يوم25نوفمبر والجدولة،والخطة تسجل2ديسمبر؛ لا نستنتج النشر من التاريخ."
         }
       ]
     },
@@ -870,6 +932,12 @@
           "type": "selected_for_week",
           "week": 5,
           "basis": "نصيحة إنجليزية مباشرة مع عينات بصرية وفحص السجل والخطة؛ مقترح فقط."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
         }
       ]
     },
@@ -878,8 +946,8 @@
       "idea_id": "BR-W005-04",
       "topic_key": "dismissible-promotional-overlay",
       "title": "نافذة متجرك فتحت، يعرف العميل يسكرها؟",
-      "state": "proposed",
-      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "state": "rejected_previously_discussed",
+      "label": "مرفوض للإنتاج؛ سبق نقاشه وفق تصحيح26نوفمبر",
       "format": "Reel",
       "selected_week": 5,
       "first_seen_week": 5,
@@ -899,6 +967,11 @@
           "type": "selected_for_week",
           "week": 5,
           "basis": "نصيحة إنجليزية مباشرة مع عينات بصرية وفحص السجل والخطة؛ مقترح فقط."
+        },
+        {
+          "at": "2026-11-26",
+          "type": "owner_rejected_previously_discussed",
+          "basis": "قرار موثق في مرجع الإنتاج: اقتراح البوب أب الحالي مرفوض؛ لا يعاد اختياره."
         }
       ]
     },
@@ -933,11 +1006,133 @@
           "type": "selected_for_week",
           "week": 5,
           "basis": "Targeted owner-requested supplement; proposed, unapproved and unproduced."
+        },
+        {
+          "at": "2026-11-30",
+          "type": "observed_again",
+          "week": 6,
+          "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
+        }
+      ]
+    },
+    {
+      "id": "DfzoP8bpCS5",
+      "idea_id": "BR-W006-01",
+      "topic_key": "stockout-censored-variant-reorder",
+      "title": "الأكثر مبيعًا، أو اللي بقي متوفرًا؟",
+      "state": "proposed",
+      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "format": "Reel",
+      "selected_week": 6,
+      "first_seen_week": 6,
+      "produced_week": null,
+      "published_week": null,
+      "source_id": "DfzoP8bpCS5",
+      "source_url": "https://www.instagram.com/reel/DfzoP8bpCS5/",
+      "source_platform": "instagram",
+      "last_checked": "2026-11-30",
+      "hook": "الأسود باع أكثر، بس الأزرق خلص قبل نهاية الأسبوع. أيهم تطلب أكثر؟",
+      "brief": "متجر أغطية جوال: الأسود تصدّر إجمالي المبيعات، لكن الأزرق نفد قبل نهاية الفترة. نكشف تاريخ النفاد، ثم نقارن أيام التوفر المشتركة ونراجع قرار توزيع الطلبية بدل نسخ إجمالي المبيعات.",
+      "measure": "أيام النفاد، وتغطية المخزون، والمخزون الراكد، ودقة توقع الطلب بحسب الخيار. راقب السيولة والهامش عند إعادة الطلب؛ لا يكفي زيادة عدد القطع.",
+      "duplicate_review": "راجعت110مراجع و21فكرة بالسجل والخطة الحية. موضوعات إعادة الطلب العامة موجودة، لكن هذه الزاوية عن تحيز إجمالي المبيعات بسبب نفاد خيار مبكرًا. تختلف عن إظهار توفر المقاسات BR-W004-03 وعن مقارنة ربح المنتج. المثال أغطية جوال، وليس تيشيرتات المصدر.",
+      "events": [
+        {
+          "at": "2026-11-30",
+          "type": "selected_for_week",
+          "week": 6,
+          "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
+        }
+      ]
+    },
+    {
+      "id": "DgSm6s9IssR",
+      "idea_id": "BR-W006-02",
+      "topic_key": "estimated-arrival-date-before-buy",
+      "title": "يوصل قبل المناسبة، أو بعدها؟",
+      "state": "proposed",
+      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "format": "Reel",
+      "selected_week": 6,
+      "first_seen_week": 6,
+      "produced_week": null,
+      "published_week": null,
+      "source_id": "DgSm6s9IssR",
+      "source_url": "https://www.instagram.com/reel/DgSm6s9IssR/",
+      "source_platform": "instagram",
+      "last_checked": "2026-11-30",
+      "hook": "عميلك يحتاج الهدية الخميس. يعرف إذا بتلحق من صفحة متجرك؟",
+      "brief": "متجر هدايا: عميلة تحتاج الهدية قبل مناسبة. تقرأ «3إلى5أيام عمل» ثم تبدأ تحسب. نراجع الوجهة ووقت الطلب، ونظهر نطاق الوصول التقديري الذي يستطيع المتجر دعمه في نفس رحلة الشراء.",
+      "measure": "فهم الموعد قبل الدفع، وأسئلة «متى يوصل؟»، ونسبة الوصول ضمن الموعد المعلن. راقب إلغاء الطلبات والشكاوى؛ وضوح الموعد دون الوفاء به لا ينجح.",
+      "duplicate_review": "زاوية الموعد قبل الشراء تختلف عن حالة تجهيز الطلب BR-W003-01 وعن خط السيولة ومواعيد التحصيل. فحصت الخطة والمراجع؛ لا نعيد عرض تكلفة الشحن أو ريل الكنبة أو توقيت رسائل الترحيب.",
+      "events": [
+        {
+          "at": "2026-11-30",
+          "type": "selected_for_week",
+          "week": 6,
+          "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
+        }
+      ]
+    },
+    {
+      "id": "DgNbZYoIjzK",
+      "idea_id": "BR-W006-03",
+      "topic_key": "mobile-purchase-action-after-scroll",
+      "title": "اقتنع بالمنتج، وين زر الشراء؟",
+      "state": "proposed",
+      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "format": "Reel",
+      "selected_week": 6,
+      "first_seen_week": 6,
+      "produced_week": null,
+      "published_week": null,
+      "source_id": "DgNbZYoIjzK",
+      "source_url": "https://www.instagram.com/reel/DgNbZYoIjzK/",
+      "source_platform": "instagram",
+      "last_checked": "2026-11-30",
+      "hook": "عميلك اقتنع بالشنطة وهو يقرأ، بس وين يضغط عشان يشتري؟",
+      "brief": "متجر حقائب لابتوب: عميل يقرأ الخامة والمراجعات ثم يقرر. نكشف أن الزر بعيد أعلى الصفحة، ثم نختبر شريطًا واضحًا يعيده للاختيار الصحيح أو يضيف الخيار المكتمل دون حجب ما يقرأه.",
+      "measure": "نجاح الوصول للفعل الصحيح بعد القراءة، وأخطاء الخيارات، وإتمام الطلب والمتبقي لكل زائر. زيادة نقرات الزر وحدها ليست نجاحًا.",
+      "duplicate_review": "BR-W004-04 عن تأكيد ما أضيف بعد الضغط، وBR-W004-03 عن توفر المقاسات. هنا الوصول لفعل الشراء أثناء قراءة صفحة طويلة؛ لا إعادة لموضع زر مقاس أو تأكيد السلة. تحققت من الخطة حتى المحفظة والكوبون.",
+      "events": [
+        {
+          "at": "2026-11-30",
+          "type": "selected_for_week",
+          "week": 6,
+          "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
+        }
+      ]
+    },
+    {
+      "id": "DgVAoC7yF_K",
+      "idea_id": "BR-W006-04",
+      "topic_key": "persistent-visible-checkout-labels",
+      "title": "كتب عنوانه، واختفى اسم الخانة",
+      "state": "proposed",
+      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "format": "Reel",
+      "selected_week": 6,
+      "first_seen_week": 6,
+      "produced_week": null,
+      "published_week": null,
+      "source_id": "DgVAoC7yF_K",
+      "source_url": "https://www.instagram.com/reel/DgVAoC7yF_K/",
+      "source_platform": "instagram",
+      "last_checked": "2026-11-30",
+      "hook": "عميلك كتب عنوانه، بس يتذكر وش طلبت منه هالخانة؟",
+      "brief": "متجر مستلزمات رحلات: عميل يكتب عنوان التوصيل، فتختفي أسماء الحقول. نرجع لنفس العنوان ونبقي أسماء الخانات فوق المدخلات، ثم نطلب منه التأكد من المبنى والشقة قبل المتابعة.",
+      "measure": "فهم معنى كل حقل بعد تعبئته، وأخطاء نقل بيانات العنوان، وإتمام المهمة بلوحة المفاتيح وعلى الجوال. لا نعد تحسين الشكل وحده بيعًا إضافيًا.",
+      "duplicate_review": "الخطة تعالج رسالة الخطأ عند البريد والحقل الاختياري، لكنها لا تعالج اختفاء اسم الحقل عند الكتابة. هذه زاوية تسمية مستمرة، وليست توقيت البوب أب المرفوض أو مجرد إضافة حقول.",
+      "events": [
+        {
+          "at": "2026-11-30",
+          "type": "selected_for_week",
+          "week": 6,
+          "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
         }
       ]
     }
   ],
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-11-30",
   "policy": {
     "output": "Reels only",
     "sources": "أي منصة عامة مناسبة، منها Instagram وTikTok وYouTube، دون حصر",
@@ -1028,6 +1223,20 @@
         "BR-W005-05"
       ],
       "note": "فكرة جديدة ومرجعان داعمان؛ لا تعديل نسخ معتمدة أو تكليف إنتاج."
+    },
+    {
+      "batch": "W006",
+      "date": "2026-11-30",
+      "selected_source_ids": [
+        "DfzoP8bpCS5",
+        "DgSm6s9IssR",
+        "DgNbZYoIjzK",
+        "DgVAoC7yF_K"
+      ],
+      "attempted_resources": 106,
+      "provider_attempts": 32,
+      "successful_provider_requests": 30,
+      "provider_pause": "Composio Instant wallet exhausted before final archive transcript; no retry or top-up."
     }
   ],
   "recommended_concepts": [
@@ -1139,14 +1348,16 @@
         {
           "platform": "Instagram",
           "format": "Reel",
-          "state": "approved_scheduled",
+          "state": "published",
           "selected_on": "2026-11-19",
           "script_approved": true,
           "produced": true,
-          "published": false,
-          "scheduled": true,
+          "published": true,
+          "scheduled": false,
           "revision": "v7",
-          "scheduled_for": "2026-11-23T21:00:00+03:00"
+          "scheduled_for": "2026-11-23T21:00:00+03:00",
+          "published_on": "2026-11-23",
+          "published_week": 5
         }
       ],
       "owner_instruction": "من الرادار، اختر اللي نعملها، وحط عليها إشارة واضحة إنها الفكرة استعملناها.",
@@ -1158,6 +1369,11 @@
           "at": "2026-11-22",
           "event": "current_delivery_and_live_plan_verified",
           "basis": "الكنبةv7معتمدة ومجدولة؛ لم تنشر بعد. المصباح يبقى مؤجلًا."
+        },
+        {
+          "at": "2026-11-30",
+          "event": "publication_status_read_from_live_plan",
+          "basis": "الخطة الحية تسجل ريل الكنبة تم النشر،لا استنتاج من مرور التاريخ."
         }
       ]
     }

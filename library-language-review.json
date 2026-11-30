@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-11-18T07:10:58.452587+00:00",
-  "archived_total": 110,
-  "eligible_count": 83,
+  "archived_total": 114,
+  "eligible_count": 87,
   "hidden_count": 27,
   "retained_original_ids": [
     "Desit-9opB-",
@@ -372,6 +372,45 @@
         "Dfm990dBBih"
       ],
       "refresh_scope": "Only IDs encountered in current feeds; other snapshots retain their actual observation dates."
+    },
+    {
+      "date": "2026-11-30",
+      "week": "W006",
+      "new_ids": [
+        "DfzoP8bpCS5",
+        "DgSm6s9IssR",
+        "DgNbZYoIjzK",
+        "DgVAoC7yF_K"
+      ],
+      "refreshed_ids": [
+        "Dew5XCMO8mz",
+        "DeunCroOzES",
+        "DeznS2YO-_9",
+        "DekuqC0IpMG",
+        "DefpY3hou6y",
+        "DejxX2ZOSIV",
+        "Dee8KhGhh_e",
+        "DeICJ7cTS--",
+        "DeOBTsOIedf",
+        "DeSJoypNRLx",
+        "DeXEiZTTGWl",
+        "DfF4ncwMGAG",
+        "Dez7qxrsRNi",
+        "DfXqH7bK9gy",
+        "DfvWPhWI4Sz",
+        "Dfp2HSAIQ03",
+        "DfxFZtvsBJG",
+        "Dfm990dBBih",
+        "Df2CqH6veLZ",
+        "DgFRh8mtbUm",
+        "Df9jWclt--z"
+      ]
     }
+  ],
+  "week_6_ids": [
+    "DfzoP8bpCS5",
+    "DgSm6s9IssR",
+    "DgNbZYoIjzK",
+    "DgVAoC7yF_K"
   ]
 }

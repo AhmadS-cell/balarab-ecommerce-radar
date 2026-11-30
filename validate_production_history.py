@@ -215,9 +215,10 @@ assert len([x for x in registry['ideas'] if x['selected_week']==4])==5
 for id in added:
  r=lookup[id]
  assert r['contentLanguage']=='en' and r['teachingEligible'] and r['visibleEligible']
- assert r['sourceBatch']=='SOURCE-20261118' and r['producedWeek'] is None and r['publishedWeek'] is None
+ assert r['sourceBatch']=='SOURCE-20261118' and r['publishedWeek'] is None
+ assert r['producedWeek']==(5 if id=='DfxFZtvsBJG' else None)
  assert any(o['at']=='2026-11-18' for o in r['metricObservations']) and r['visualSampleSeconds'] and r['weeklyIdea']['factCheckLinks']
- if r['ideaId']:assert r['productionState']=='proposed'
+ if r['ideaId']:assert r['productionState']==('approved_scheduled' if id=='DfxFZtvsBJG' else 'proposed')
  else:assert r['productionState']=='reference_only'
 for id in ['DfxFZtvsBJG','DfpQxlxOK90']:
  assert lookup[id]['comments'] is None and lookup[id]['rawReportedComments']==0
@@ -230,12 +231,13 @@ assert 'id="source-review-18"' in page and '<option value="sources18">' in page
 print('PASS: targeted18November additions, comparative evidence, unknown conflicting counts and proposal-only states.')
 
 # W005 uses relative views as descriptive evidence, without a fixed reach or ratio gate.
-assert len(rows)==110 and len(eligible)==83
-assert len(registry['ideas'])==21 and len([x for x in registry['ideas'] if x['selected_week']==5])==5
+assert len(rows)==114 and len(eligible)==87
+assert len(registry['ideas'])==25 and len([x for x in registry['ideas'] if x['selected_week']==5])==5
 assert set(audit['week_5_ids'])=={'DfwVVFiNpZf','DfzDVl6oTYY','Df2CqH6veLZ','DgAgJPJhj-K'}
 for id in audit['week_5_ids']:
  r=lookup[id];q=r['quality_assessment'];peers=q['peers']
- assert r['weeklyBatch']=='W005' and r['selectedWeek']==5 and r['productionState']=='proposed'
+ assert r['weeklyBatch']=='W005' and r['selectedWeek']==5
+ assert r['productionState']==('rejected_previously_discussed' if id=='DgAgJPJhj-K' else 'proposed')
  assert r['producedWeek'] is None and r['publishedWeek'] is None
  assert r['contentLanguage']=='en' and r['teachingEligible'] and r['visibleEligible']
  assert r['animationVerified'] and r['visualSampleSeconds'] and r['weeklyIdea']['factCheckLinks']
@@ -252,9 +254,9 @@ assert lookup['DfF4ncwMGAG']['productionState']=='approved_scheduled' and lookup
 assert lookup['DefpY3hou6y']['productionState']!='approved_scheduled'
 tips=(root/'docs/tips.html').read_text(encoding='utf-8')
 t=json.loads(re.search(r'<script[^>]*id="tips-methods-data"[^>]*>(.*?)</script>',tips,re.S).group(1))
-assert len(t['methods'])==16 and len({m['method_id'] for m in t['methods']})==16
-assert t['inventory']['posts']==254 and t['inventory']['videos']==249 and t['inventory']['transcripts_reviewed']==14
-assert t['inventory']['inventory_only_videos']==235 and t['inventory']['visual_review_pending']==0
+assert len(t['methods'])==19 and len({m['method_id'] for m in t['methods']})==19
+assert t['inventory']['posts']==272 and t['inventory']['videos']==266 and t['inventory']['transcripts_reviewed']==15
+assert t['inventory']['inventory_only_videos']==251 and t['inventory']['visual_review_pending']==0
 for m in t['methods']:
  assert m['experiment']['status']=='not_tested'
  if m['method_id'] in ['TIP-003','TIP-004','TIP-009']:
@@ -275,3 +277,31 @@ assert lookup["DgFRh8mtbUm"]["productionState"]=="proposed"
 assert all(lookup[x]["productionState"]=="reference_only" for x in ["Df2Q8RwtM4m","Df9jWclt--z"])
 assert "id=\"acuisight-ideas\"" in page
 print("PASS: Acuisight source review and support-only deduplication.")
+
+# W006: all sources attempted, four reviewed tips, no duplicated production or automatic verdict.
+assert set(audit['week_6_ids'])=={'DfzoP8bpCS5','DgSm6s9IssR','DgNbZYoIjzK','DgVAoC7yF_K'}
+assert len([x for x in registry['ideas'] if x['selected_week']==6])==4
+assert next(x for x in registry['weeks'] if x['number']==6)['period_start']=='2026-11-29'
+for id in audit['week_6_ids']:
+ r=lookup[id];q=r['quality_assessment'];peers=q['peers']
+ assert r['weeklyBatch']=='W006' and r['contentLanguage']=='en' and r['visibleEligible'] and r['teachingEligible']
+ assert r['productionState']=='proposed' and r['producedWeek'] is None and r['publishedWeek'] is None
+ assert r['visualSampleSeconds'] and r['animationVerified'] and r['weeklyIdea']['factCheckLinks']
+ assert all(x['id']!=id and x['creator']==r['author'] and x['platform']==r['platform'] for x in peers)
+ assert q['sample_n']==len(peers) and statistics.median(x['views'] for x in peers)==q['median_views']
+ assert statistics.mean(x['views'] for x in peers)==q['mean_views']
+ assert r['format_analysis']['review_basis']=='sampled_frames' and r['format_analysis']['observations']
+ assert len(r['hooks'])>=3 and r['measure'] and r['duplicateReview']
+ assert r['special_attention']['eligible']==(r['views']>=2000)
+assert lookup['DgSm6s9IssR']['quality_assessment']['sample_n']==2
+assert lookup['DgNbZYoIjzK']['quality_assessment']['sample_n']==3
+assert 'id="week-6"' in page and '<option value="w006">' in page and "get('review')==='w006'" in page
+assert 'id="week-5-section"' in page and 'id="acuisight-ideas"' in page
+assert '★ اهتمام خاص · 2000+ مشاهدة' in page
+for id in ['TIP-017','TIP-018','TIP-019']:
+ m=next(m for m in t['methods'] if m['method_id']==id)
+ assert m['experiment']['status']=='not_tested' and m['when_as_stated'] is None
+ assert m['source_ids']==['DgTSl1ssnK-'] and m['balarab_trial_proposal']
+assert next(x for x in t['sources'] if x['id']=='DVCa0Q8kfSl')['review_status']=='inventory_only'
+assert next(x for x in registry['content_usage'] if x['idea_id']=='RA-201')['outputs'][1]['published'] is True
+print('PASS: W006 source-first teaching, sampled format evidence, relative views, flags and preserved trial/production history.')
