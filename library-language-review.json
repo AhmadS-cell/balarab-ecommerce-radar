@@ -1,7 +1,7 @@
 {
   "checked_at": "2026-11-18T07:10:58.452587+00:00",
-  "archived_total": 114,
-  "eligible_count": 87,
+  "archived_total": 115,
+  "eligible_count": 88,
   "hidden_count": 27,
   "retained_original_ids": [
     "Desit-9opB-",
@@ -405,6 +405,15 @@
         "DgFRh8mtbUm",
         "Df9jWclt--z"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "week": "W007",
+      "new_ids": [
+        "0QEnPjTmnTY"
+      ],
+      "refreshed_ids": [],
+      "incomplete_batch": true
     }
   ],
   "week_6_ids": [
@@ -412,5 +421,8 @@
     "DgSm6s9IssR",
     "DgNbZYoIjzK",
     "DgVAoC7yF_K"
+  ],
+  "week_7_ids": [
+    "0QEnPjTmnTY"
   ]
 }

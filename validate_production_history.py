@@ -149,7 +149,7 @@ assert set(audit['weekly_batch_ids'])=={'DfKErm-MuAR','DfF4ncwMGAG','Dez7qxrsRNi
 for id in audit['weekly_batch_ids']:
  r=lookup[id]
  assert r['weeklyBatch']=='W002' and r['selectedWeek']==2
- assert (r['productionState']=='approved_scheduled' and r['producedWeek']==4 and r['publishedWeek'] is None) if id=='DfF4ncwMGAG' else (r['productionState']=='proposed' and r['producedWeek'] is None and r['publishedWeek'] is None)
+ assert (r['productionState']=='published' and r['producedWeek']==4 and r['publishedWeek'] is None) if id=='DfF4ncwMGAG' else (r['productionState']=='proposed' and r['producedWeek'] is None and r['publishedWeek'] is None)
  assert r['weeklyIdea']['example'] and r['weeklyIdea']['measure'] and r['weeklyIdea']['duplicateReview']
  assert r['teachingEligible'] and r['contentLanguage']=='en' and r['visibleEligible']
 assert len([x for x in registry['ideas'] if x['selected_week']==2])==4
@@ -231,8 +231,8 @@ assert 'id="source-review-18"' in page and '<option value="sources18">' in page
 print('PASS: targeted18November additions, comparative evidence, unknown conflicting counts and proposal-only states.')
 
 # W005 uses relative views as descriptive evidence, without a fixed reach or ratio gate.
-assert len(rows)==114 and len(eligible)==87
-assert len(registry['ideas'])==25 and len([x for x in registry['ideas'] if x['selected_week']==5])==5
+assert len(rows)==115 and len(eligible)==88
+assert len(registry['ideas'])==26 and len([x for x in registry['ideas'] if x['selected_week']==5])==5
 assert set(audit['week_5_ids'])=={'DfwVVFiNpZf','DfzDVl6oTYY','Df2CqH6veLZ','DgAgJPJhj-K'}
 for id in audit['week_5_ids']:
  r=lookup[id];q=r['quality_assessment'];peers=q['peers']
@@ -250,7 +250,7 @@ assert 'id="week-5"' in page and '<option value="w005">' in page and "get('revie
 assert 'id="source-review-18-section"' in page
 assert 'id="photography-objects"' in page and 'id="photography-fashion-model"' in page
 assert next(x for x in registry['ideas'] if x['idea_id']=='BR-W002-02')['produced_week']==4
-assert lookup['DfF4ncwMGAG']['productionState']=='approved_scheduled' and lookup['DfF4ncwMGAG']['publishedWeek'] is None
+assert lookup['DfF4ncwMGAG']['productionState']=='published' and lookup['DfF4ncwMGAG']['publishedWeek'] is None
 assert lookup['DefpY3hou6y']['productionState']!='approved_scheduled'
 tips=(root/'docs/tips.html').read_text(encoding='utf-8')
 t=json.loads(re.search(r'<script[^>]*id="tips-methods-data"[^>]*>(.*?)</script>',tips,re.S).group(1))
@@ -262,7 +262,7 @@ for m in t['methods']:
  if m['method_id'] in ['TIP-003','TIP-004','TIP-009']:
   assert m['experiment']['trials'][0]['trial_id']=='BR-EXP-GIFT-TIP004-20261120'
   assert m['experiment']['trials'][0]['results'] is None
-  assert m['experiment']['phase']=='approved_scheduled_unmeasured'
+  assert m['experiment']['phase']=='published_unmeasured'
 assert 'DfamuA6xFRK' in next(m for m in t['methods'] if m['method_id']=='TIP-006')['source_ids']
 assert '<meta name="robots" content="noindex' in tips
 print('PASS: W005 relative-view evidence, preservation, independent production stages and Tips trial history.')
@@ -285,7 +285,8 @@ assert next(x for x in registry['weeks'] if x['number']==6)['period_start']=='20
 for id in audit['week_6_ids']:
  r=lookup[id];q=r['quality_assessment'];peers=q['peers']
  assert r['weeklyBatch']=='W006' and r['contentLanguage']=='en' and r['visibleEligible'] and r['teachingEligible']
- assert r['productionState']=='proposed' and r['producedWeek'] is None and r['publishedWeek'] is None
+ assert r['productionState']==({'DfzoP8bpCS5':'approved_ready_for_scheduling','DgNbZYoIjzK':'rejected_owner_no_added_value'}.get(id,'proposed'))
+ assert r['producedWeek']==(6 if id=='DfzoP8bpCS5' else None) and r['publishedWeek'] is None
  assert r['visualSampleSeconds'] and r['animationVerified'] and r['weeklyIdea']['factCheckLinks']
  assert all(x['id']!=id and x['creator']==r['author'] and x['platform']==r['platform'] for x in peers)
  assert q['sample_n']==len(peers) and statistics.median(x['views'] for x in peers)==q['median_views']
@@ -305,3 +306,17 @@ for id in ['TIP-017','TIP-018','TIP-019']:
 assert next(x for x in t['sources'] if x['id']=='DVCa0Q8kfSl')['review_status']=='inventory_only'
 assert next(x for x in registry['content_usage'] if x['idea_id']=='RA-201')['outputs'][1]['published'] is True
 print('PASS: W006 source-first teaching, sampled format evidence, relative views, flags and preserved trial/production history.')
+
+# W007: one verified specialist Short; never fill the count with unreviewed sources.
+assert len([x for x in registry['ideas'] if x['selected_week']==7])==1
+r=lookup['0QEnPjTmnTY']
+assert r['contentLanguage']=='en' and r['teachingEligible'] and r['visibleEligible']
+assert r['sourceFormat']=='shorts' and r['platform']=='youtube'
+assert r['weeklyBatch']=='W007' and r['productionState']=='proposed'
+assert r['views']==47 and r['capturedAt']=='2026-12-06'
+assert not r['animationVerified'] and not r['special_attention']['eligible']
+assert r['quality_assessment']['sample_n']==0 and r['quality_assessment']['median_views'] is None
+assert r['producedWeek'] is None and r['publishedWeek'] is None
+assert 'id="week-7"' in page and '<option value="w007">' in page
+assert 'id="week-6-section"' in page
+print('PASS: W007 low-reach specialist, preserved production/rejection states and incomplete coverage.')

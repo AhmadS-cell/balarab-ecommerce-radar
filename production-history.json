@@ -63,6 +63,15 @@
       "period_end": "2026-12-05",
       "label": "الأسبوع السادس",
       "note": "تشغيل30نوفمبر ضمن أسبوع29نوفمبر؛ أربع نصائح. لا إعادة ترقيم خطة السوشال أو مواعيد نشر."
+    },
+    {
+      "number": 7,
+      "id": "W007",
+      "prepared_on": "2026-12-06",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-12",
+      "label": "الأسبوع السابع",
+      "note": "مرجع متخصص واحد مؤهل؛ دفعة غير مكتملة بسبب قيود الوصول، دون ملء العدد بفيديوهات غير متحققة."
     }
   ],
   "ideas": [
@@ -71,8 +80,8 @@
       "idea_id": "BR-W001-01",
       "topic_key": "product-value-occasion",
       "title": "التموضع: القلم اليومي والقلم الفاخر",
-      "state": "youtube_scheduled_instagram_ready",
-      "label": "النسخة5معتمدة، إنستجرام جاهز ويوتيوب مجدول",
+      "state": "published",
+      "label": "استُخدمت الفكرة؛ الخطة الحية تسجل النشر، وتاريخ النشر الفعلي غير مثبت هنا",
       "sheet_row": 49,
       "hook": "ليش عميلك يدفع أكثر على قلم؟",
       "brief": "ريل قصصي بمقارنة قلم يومي وقلم فاخر، ونفس العميل في استخدام مكتبي ثم اختيار هدية ترقية. يتغير سبب الاختيار، ثم نفهم التموضع: لمن المنتج، ومتى يحتاجه، ولماذا يفضله على البدائل. الوصف والصورة والتغليف والخدمة تثبت قيمة موجودة فعلًا. لا يختزل الريل إلى ترتيب الصفحة أو صفات المنتج. النسخة2نحو196كلمة، مسودة للمراجعة.",
@@ -131,6 +140,13 @@
           "type": "source_observed_again",
           "week": 4,
           "basis": "مراجعة أسبوعية للمصدر وحفظ الحالة السابقة؛ لا اختيار جديد أو تكليف مكرر. الخطة الحية قرئت حتى الصف70."
+        },
+        {
+          "at": "2026-12-06",
+          "type": "current_state_reconciled",
+          "state": "published",
+          "basis": "الخطة الحية وقرارات المالك والتسليم المعتمد؛ تاريخ الرصد لا يساوي تاريخ النشر.",
+          "produced_week_verified": null
         }
       ],
       "script_version": 5,
@@ -139,15 +155,17 @@
       "scheduled": true,
       "published": false,
       "duration_seconds": 104.07,
-      "youtube_schedule": "2026-12-03T19:00:00+03:00"
+      "youtube_schedule": "2026-12-03T19:00:00+03:00",
+      "publication_observed_on": "2026-12-06",
+      "publication_date_unknown": true
     },
     {
       "id": "DekuqC0IpMG",
       "idea_id": "BR-W001-02",
       "topic_key": "pricing-real-bundle-reference",
       "title": "هل خيارك الأغلى يساعد على بيع الباقة المناسبة؟",
-      "state": "youtube_scheduled_instagram_ready",
-      "label": "النسخة4معتمدة، إنستجرام جاهز ويوتيوب مجدول؛ لم ينشر",
+      "state": "published",
+      "label": "استُخدمت الفكرة؛ الخطة الحية تسجل النشر، وتاريخ النشر الفعلي غير مثبت هنا",
       "sheet_row": 50,
       "hook": "الباقة الأغلى عندك ممكن تساعد العميل يختار، حتى لو ما اشتراها.",
       "brief": "ريل يقارن ثلاث باقات تختلف فعلًا في المحتوى أو الخدمة. تتغير نقطة المقارنة عند ظهور الباقة الأعلى. مثال افتراضي معلن، مع قيمة حقيقية لكل باقة وقياس التحويل وهامش مساهمة الطلب. لا ننقل قصة Tesla أو أسعارها غير المتحققة ولا نصنع باقة وهمية.",
@@ -204,6 +222,13 @@
           "type": "observed_again",
           "week": 6,
           "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
+        },
+        {
+          "at": "2026-12-06",
+          "type": "current_state_reconciled",
+          "state": "published",
+          "basis": "الخطة الحية وقرارات المالك والتسليم المعتمد؛ تاريخ الرصد لا يساوي تاريخ النشر.",
+          "produced_week_verified": null
         }
       ],
       "script_version": 4,
@@ -211,15 +236,17 @@
       "instagram_ready": true,
       "youtube_scheduled": true,
       "published": false,
-      "approved_version_note": "فحص الصف50في1نوفمبر: قهوة60و120و140ريالًا؛ النسخة4بصوت ناصر،2:23، جاهزة لإنستجرام ويوتيوب مجدول8ديسمبر19بتوقيت عمّان ولم ينشر."
+      "approved_version_note": "فحص الصف50في1نوفمبر: قهوة60و120و140ريالًا؛ النسخة4بصوت ناصر،2:23، جاهزة لإنستجرام ويوتيوب مجدول8ديسمبر19بتوقيت عمّان ولم ينشر.",
+      "publication_observed_on": "2026-12-06",
+      "publication_date_unknown": true
     },
     {
       "id": "DefpY3hou6y",
       "idea_id": "BR-W001-03",
       "topic_key": "product-use-ownership-imagery",
       "title": "كيف تجعل العميل يتخيّل المنتج في حياته؟",
-      "state": "queued",
-      "label": "في قائمة الريلز التالية",
+      "state": "published",
+      "label": "استُخدمت الفكرة؛ ريل المصباح منشور وفق الخطة الحية6ديسمبر",
       "sheet_row": 51,
       "hook": "عميل متجرك ما يقدر يلمس المنتج، كيف تخليه يتخيّل استخدامه؟",
       "brief": "ريل على منتج جديد وموقف استخدام واضح، مثل مصباح على مكتب العمل: نفس المنتج معزول ثم داخل استخدام واقعي ومقياس مفهوم. لا نكرر كوب السيارة أو زاوية ملاءمة أبعاده في الصف27. نقل الفكرة من اللمس إلى عرض الاستخدام أونلاين فرضية اختبار لا أثر بيعي مضمون.",
@@ -270,8 +297,17 @@
           "type": "observed_again",
           "week": 6,
           "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
+        },
+        {
+          "at": "2026-12-06",
+          "type": "current_state_reconciled",
+          "state": "published",
+          "basis": "الخطة الحية وقرارات المالك والتسليم المعتمد؛ تاريخ الرصد لا يساوي تاريخ النشر.",
+          "produced_week_verified": null
         }
-      ]
+      ],
+      "publication_observed_on": "2026-12-06",
+      "publication_date_unknown": true
     },
     {
       "id": "DeRzDazODdV",
@@ -432,8 +468,8 @@
       "idea_id": "BR-W002-02",
       "topic_key": "free-extra-versus-discount-unit-economics",
       "title": "الإضافة المجانية: قيمة للعميل وحسبة للمتجر",
-      "state": "approved_scheduled",
-      "label": "أنتج واعتمدv7ومجدول؛ لم ينشر بعد",
+      "state": "published",
+      "label": "استُخدمت الفكرة؛ ريل الهدية منشور وفق الخطة الحية6ديسمبر",
       "format": "Reel",
       "selected_week": 2,
       "first_seen_week": 2,
@@ -483,8 +519,17 @@
           "type": "observed_again",
           "week": 6,
           "basis": "ظهور المرجع نفسه لا ينشئ تكليف إنتاج جديدًا."
+        },
+        {
+          "at": "2026-12-06",
+          "type": "current_state_reconciled",
+          "state": "published",
+          "basis": "الخطة الحية وقرارات المالك والتسليم المعتمد؛ تاريخ الرصد لا يساوي تاريخ النشر.",
+          "produced_week_verified": 4
         }
-      ]
+      ],
+      "publication_observed_on": "2026-12-06",
+      "publication_date_unknown": true
     },
     {
       "id": "Dez7qxrsRNi",
@@ -1020,12 +1065,12 @@
       "idea_id": "BR-W006-01",
       "topic_key": "stockout-censored-variant-reorder",
       "title": "الأكثر مبيعًا، أو اللي بقي متوفرًا؟",
-      "state": "proposed",
-      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "state": "approved_ready_for_scheduling",
+      "label": "استُخدمت الفكرة؛ ريل اللون النافد معتمد وجاهز، لم ينشر بعد",
       "format": "Reel",
       "selected_week": 6,
       "first_seen_week": 6,
-      "produced_week": null,
+      "produced_week": 6,
       "published_week": null,
       "source_id": "DfzoP8bpCS5",
       "source_url": "https://www.instagram.com/reel/DfzoP8bpCS5/",
@@ -1041,6 +1086,13 @@
           "type": "selected_for_week",
           "week": 6,
           "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
+        },
+        {
+          "at": "2026-12-06",
+          "type": "current_state_reconciled",
+          "state": "approved_ready_for_scheduling",
+          "basis": "الخطة الحية وقرارات المالك والتسليم المعتمد؛ تاريخ الرصد لا يساوي تاريخ النشر.",
+          "produced_week_verified": 6
         }
       ]
     },
@@ -1078,8 +1130,8 @@
       "idea_id": "BR-W006-03",
       "topic_key": "mobile-purchase-action-after-scroll",
       "title": "اقتنع بالمنتج، وين زر الشراء؟",
-      "state": "proposed",
-      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "state": "rejected_owner_no_added_value",
+      "label": "مرفوض للإنتاج بقرار30نوفمبر؛ لا قيمة إضافية كافية لهذه المعالجة",
       "format": "Reel",
       "selected_week": 6,
       "first_seen_week": 6,
@@ -1099,6 +1151,13 @@
           "type": "selected_for_week",
           "week": 6,
           "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
+        },
+        {
+          "at": "2026-12-06",
+          "type": "current_state_reconciled",
+          "state": "rejected_owner_no_added_value",
+          "basis": "الخطة الحية وقرارات المالك والتسليم المعتمد؛ تاريخ الرصد لا يساوي تاريخ النشر.",
+          "produced_week_verified": null
         }
       ]
     },
@@ -1130,9 +1189,38 @@
           "basis": "فحص المصدر الإنجليزي والتدريس وعينات الأصل والخطة والسجل؛ لا اعتماد أو إنتاج."
         }
       ]
+    },
+    {
+      "id": "0QEnPjTmnTY",
+      "idea_id": "BR-W007-01",
+      "topic_key": "paid-preorders-demand-before-inventory-commitment",
+      "title": "تقدر تعرف الطلب قبل ما تجمّد فلوسك بالمخزون؟",
+      "state": "proposed",
+      "label": "مقترح للمراجعة؛ لم يعتمد أو ينتج أو ينشر",
+      "format": "Reel",
+      "selected_week": 7,
+      "first_seen_week": 7,
+      "produced_week": null,
+      "published_week": null,
+      "source_id": "0QEnPjTmnTY",
+      "source_url": "https://www.youtube.com/shorts/0QEnPjTmnTY",
+      "source_platform": "youtube",
+      "last_checked": "2026-12-06",
+      "hook": "كلهم قالوا نبي الكرسي الجديد. كم واحد مستعد يطلبه؟",
+      "brief": "متجر رحلات يجهز دفعة جديدة من كراسي التخييم. بدل شراء كمية كبيرة من توقع شفهي، يعرض طلبًا مسبقًا واضحًا بموعد مدعوم ويقارن الطلبات المدفوعة بالاهتمام قبل تثبيت كمية الدفعة.",
+      "measure": "قارن دقة كمية الدفعة والمخزون الباقي بعد الإطلاق وتوقيت النقد الفعلي، مع إلغاءات الطلب المسبق والالتزام بالتسليم. لا تعتبر الحجز غير المدفوع سيولة.",
+      "duplicate_review": "راجعت114مرجعًا و25فكرة، والخطة الحية H4:O90. صف المنتجات النافدة يتناول خيارات العميل عند النفاد، وصفا السيولة يشرحان فرق المبيعات والتحصيل. هذه زاوية التزام بكمية إطلاق جديد بناء على طلب مسبق مدفوع، لا إعادة شرح تنبيه التوفر أو اللون النافد BR-W006-01.",
+      "events": [
+        {
+          "at": "2026-12-06",
+          "type": "selected_for_week",
+          "week": 7,
+          "basis": "نص المصدر الإنجليزي الكامل وعينات أصلShortsوالخطة؛قليل المشاهدات ومقترح فقط."
+        }
+      ]
     }
   ],
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-06",
   "policy": {
     "output": "Reels only",
     "sources": "أي منصة عامة مناسبة، منها Instagram وTikTok وYouTube، دون حصر",
@@ -1237,6 +1325,18 @@
       "provider_attempts": 32,
       "successful_provider_requests": 30,
       "provider_pause": "Composio Instant wallet exhausted before final archive transcript; no retry or top-up."
+    },
+    {
+      "batch": "W007",
+      "date": "2026-12-06",
+      "selected_source_ids": [
+        "0QEnPjTmnTY"
+      ],
+      "attempted_resources": 106,
+      "provider_calls": 0,
+      "partial_resources": 44,
+      "unavailable_resources": 62,
+      "note": "الموصلات البحثية غير متاحة في الجلسة؛المصادر العامة وRSSمراجعة جزئية،لا تغطية كاملة أو حكم بعدم وجود جديد."
     }
   ],
   "recommended_concepts": [
